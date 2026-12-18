@@ -1,0 +1,21 @@
+po_id,department,year,quarter,supplier,description,amount,risk_score,reasons,source_file
+11610,Children,2024,3,THE D HOTEL,IP Accommodation and/or Related Costs,1860000.0,3,possible duplicate; round amount; large order,Children PO over 20k Q3 2024.pdf
+11611,Children,2024,3,THE D HOTEL,IP Accommodation and/or Related Costs,1860000.0,3,possible duplicate; round amount; large order,Children PO over 20k Q3 2024.pdf
+14442,Children,2024,4,THE D HOTEL (FAIRKEEP LIMITED),IP Accommodation and/or Related Costs,1860000.0,3,possible duplicate; round amount; large order,Children PO over 20k Q4 2024.pdf
+14443,Children,2024,4,THE D HOTEL (FAIRKEEP LIMITED),IP Accommodation and/or Related Costs,1860000.0,3,possible duplicate; round amount; large order,Children PO over 20k Q4 2024.pdf
+17866,Taoiseach,2023,4,NATIONAL TREASURY MANAGEMENT AGENCY,Reimbursement to the State Claims Agency in respect of third-party legal costs directed for payment by the IBRC Commission,1142213.24,3,dominant supplier; year-end spike; large order,report-of-pos-in-excess-of-20000-q3-2023.pdf
+17880,Taoiseach,2023,4,NATIONAL TREASURY MANAGEMENT AGENCY,Reimbursement to the State Claims Agency in respect of third-party legal costs directed for payment by the IBRC Commission,360431.9,3,dominant supplier; year-end spike; large order,report-of-pos-in-excess-of-20000-q4-2023.pdf
+18526,Transport,2024,3,CHC (Ireland) Ltd,IRCG: Helicopter Service,6622741.88,2,dominant supplier; large order,Transport PO over 20k Q3 2024.pdf
+18422,Transport,2024,2,CHC (Ireland) Ltd,IRCG: Helicopter Service,6554418.53,2,dominant supplier; large order,Transport PO over 20k Q2 2024.pdf
+18629,Transport,2024,4,CHC (Ireland) Ltd,IRCG: Helicopter Service,6554307.17,2,dominant supplier; large order,Transport PO over 20k Q4 2024.pdf
+18173,Transport,2023,3,CHC (Ireland) Ltd,IRCG: Helicopter Service,6517165.09,2,dominant supplier; large order,Transport PO over 20k Q3 2023.pdf
+2,Children,2023,1,BUNRATTY CASTLE HOTEL,Ukraine Accommodation and/or Related Costs,4555000.0,2,round amount; large order,Children PO over 20k Q1 2023.pdf
+18423,Transport,2024,2,CHC (Ireland) Ltd,IRCG: Helicopter Service,4163686.2,2,dominant supplier; large order,Transport PO over 20k Q2 2024.pdf
+18174,Transport,2023,3,CHC (Ireland) Ltd,IRCG: Helicopter Service,3321761.24,2,dominant supplier; large order,Transport PO over 20k Q3 2023.pdf
+18424,Transport,2024,2,CHC (Ireland) Ltd,IRCG: Helicopter Service,3318558.41,2,dominant supplier; large order,Transport PO over 20k Q2 2024.pdf
+18175,Transport,2023,3,CHC (Ireland) Ltd,IRCG: Helicopter Service,3307979.13,2,dominant supplier; large order,Transport PO over 20k Q3 2023.pdf
+18630,Transport,2024,4,CHC (Ireland) Ltd,IRCG: Helicopter Service,3288365.09,2,dominant supplier; large order,Transport PO over 20k Q4 2024.pdf
+18528,Transport,2024,3,CHC (Ireland) Ltd,IRCG: Helicopter Service,3285286.36,2,dominant supplier; large order,Transport PO over 20k Q3 2024.pdf
+18529,Transport,2024,3,CHC (Ireland) Ltd,IRCG: Helicopter Service,3272846.97,2,dominant supplier; large order,Transport PO over 20k Q3 2024.pdf
+17902,Taoiseach,2024,1,NATIONAL TREASURY MANAGEMENT AGENCY,Reimbursement to the State Claims Agency in respect of third-party legal costs directed for payment by the Moriarty Tribunal,2869339.09,2,dominant supplier; large order,report-of-pos-with-value-in-excess-of-20000-q1-2024.pdf
+17853,Taoiseach,2023,3,NATIONAL TREASURY MANAGEMENT AGENCY,Reimbursement to the State Claims Agency in respect of third-party legal costs directed for payment by the IBRC Commission,2780884.35,2,dominant supplier; large order,report-of-pos-in-excess-of-20000-q3-2023.pdf

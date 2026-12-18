@@ -1,0 +1,7 @@
+check,rule,orders,pct_orders,value,pct_value
+possible_duplicate,Same supplier and same amount in the same department and quarter,3626,19.310859029663952,627924034.72,18.0143616259825
+dominant_supplier,Supplier received at least 25 % of the department's spend that year,123,0.6550567183256111,126196081.07000001,3.6204090215952616
+year_end_spike,Q4 order in a department-year where Q4 spend was at least 1.5 x the Q1-Q3 average,36,0.19172391755871546,3472554.61,0.09962328411016651
+round_amount,"Amount is an exact multiple of EUR 5,000",182,0.9692709165468392,50990000.0,1.4628398476870579
+vague_description,Description is missing or too generic to tell what was bought,108,0.5751717526761464,7205644.670000001,0.2067210070906033
+large_order,Order value is in the top 5 % for that department,942,5.016775842786387,1274174038.77,36.554472578958816
